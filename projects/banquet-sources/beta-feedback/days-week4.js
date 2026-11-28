@@ -348,5 +348,118 @@ When your eyes reach your own eyes, hold the gaze and say: "Daughter of the King
 Stay at full height for three breaths. Notice that the mirror holds a different person at the end of the practice than it did at the beginning, and that nothing changed but the truth being applied.
 
 Tomorrow, the ground under the standing: promises that do not move. Tonight, sleep with your crown returned to its place. It never actually left.`
+},
+{
+n: 25, title: "God's Promises: Titanium Baseline",
+tease: "Promises are only as strong as their maker. Today you test the material and put your weight down.",
+body: `## BEFORE YOU READ: TUNE IN
+
+Step 1: Acknowledge Your Humanity. After reading today's title, "God's Promises: Titanium Baseline," I'm feeling: Steady / Burned by broken promises / Hopeful / Testing the ground first / Hungry for something solid / Guarded / Expectant / Ready / Other: ______
+
+The promise a human broke that taught me not to trust promises: ______
+
+When I hear "God keeps His word," the part of me that flinches remembers: ______
+
+Step 2: Ask For Guidance. God, about trusting Your promises with my full weight, I need You to help me with: ______
+
+Step 3: Pray. "Father, people who said forever left by Friday. So I learned to read every promise with one eye on the exit. Today, show me a different grade of material. If Your word is really titanium, I want to stop bracing. Teach me to put my weight down. Amen."
+
+Step 4: Sit In Silence (1–2 minutes). Think of the chair you are sitting on. You did not inspect it this morning. You just sat, full weight, no ceremony, because it has held you before. Somewhere in these twenty-four days, God has held you. Sit with that evidence.
+
+Step 5: Open Your Heart. Today I'm open to: Ground that does not flex / A promise with no exit clause / Knowing the gospel cold / Unbracing / Whatever God wants to show me
+
+## SCRIPTURE
+
+Numbers 23:19 (ESV) — "God is not man, that he should lie, or a son of man, that he should change his mind..."
+
+2 Corinthians 1:20 (ESV) — "For all the promises of God find their Yes in him."
+
+Romans 10:9 (ESV) — "because, if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved."
+
+## REFLECTION: THE GROUND THAT HOLDS
+
+Every promise you have ever received was only as strong as the person who made it. That is why promises have hurt you. The words were often beautiful; the material failed. Vows flexed under pressure. Forever turned out to be an alloy of mood and convenience. So your heart did the sensible engineering thing: it stopped load-bearing on anybody's word, including, quietly, God's.
+
+Which is why today starts with material science. God is not man, that he should lie, or a son of man, that he should change his mind. The promise-keeping of God is not a better version of human promise-keeping. It is a different substance entirely, because it is anchored in what God is, not in how God feels on a given day. Man flexes. God cannot. You learned this week that love is His identity; today add this: faithfulness is His composition. Titanium does not decide daily whether to be strong. It just is, under every load, at every temperature. That is the baseline under your feet.
+
+Then Paul gathers every scattered promise into one place and tells you where they all cash out: all the promises of God find their Yes in him. In Christ. Every promise you have collected in this book, the never-leaving, the no-condemnation, the lifted head, the Helper in residence, is not a stack of separate contracts you have to keep track of. They are one Yes with many clauses, and the Yes has a name. If you have Christ, you do not have some of the promises. You have the signature that validates all of them.
+
+And that is exactly why today you must know the gospel, plainly, in your own bones, because the gospel is the baseline promise under every other promise. Here it is, with no decoration. You and I broke the family. Sin is real, and its wage is death. God the Son came in a body, lived the life we could not live, and died on a cross, carrying our record, in our place. Dead, buried. On the third day He rose, bodily, leaving the record in the grave and the grave empty. Everything this book has told you, the agape, the adoption, the standing, the fruit, hangs on that event the way a bridge hangs on bedrock. And the door into it is almost offensively simple: if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. Not perform. Not qualify. Confess and believe.
+
+If you have never actually done that, today is not a bad day to stop reading and do it. And if you did it years ago, today you check the bedrock and find it exactly where you left it. The promises of God are titanium because the Promiser died and rose to keep them. Put your weight down.
+
+## PROMPT
+
+Where are you still bracing: trusting God in words while keeping your weight on your own leg? What would full weight on His promise look like this week? ______
+
+## EXERCISE ONE: THE BASELINE LIST
+
+Gather the promises this book has handed you. Flip back if you need to: the never-leaving love, no condemnation, the Helper within, the lifted head, the heirship, the fruit on the way.
+
+The five promises from these 24 days I most need to be true: 1. ______  2. ______  3. ______  4. ______  5. ______
+
+Now write under the list, in your own hand: "All of these find their Yes in Him. One signature covers them all."
+
+## EXERCISE TWO: THE GOSPEL IN YOUR OWN HAND
+
+A promise you cannot state is a promise you cannot stand on. Write the gospel out in your own words, four sentences or fewer: what broke, what God did, what the cross and the empty grave mean, and how a person enters in: ______
+
+Now read Romans 10:9 again. If it has never been yours, make it yours, out loud, now. If it has been yours for years, say it again the way you'd re-sign a treasured document: ______
+
+## THE TURN: THE FUNCTIONAL UNBELIEF AUDIT
+
+Most believers do not doubt in doctrine. They doubt in behavior: the backup plans, the worry schedule, the white-knuckled control that says with the hands what the mouth denies.
+
+One promise I affirm on Sunday and brace against by Tuesday: ______
+
+What my bracing is costing me (sleep, peace, presence, generosity): ______
+
+What one unbraced step would look like this week: ______
+
+## NERVOUS SYSTEM RESET: THE FULL-WEIGHT BREATH
+
+Bracing lives in the muscles: the jaw, the shoulders, the stomach held tight against the next collapse.
+
+Sit supported, back against the chair. Breathe in for four counts. Hold for two. Breathe out for six, and with each exhale, let one muscle group actually land: jaw onto its hinge, shoulders onto the frame, back into the chair, weight into the seat. Eight rounds. You are practicing trust in the only place it counts: the body that stopped trusting first.
+
+Say at the end: "He is not a man, that He should lie. I can put my weight down."
+
+Where did you discover you were still holding yourself up? ______
+
+## PRAYER / AFFIRMATION
+
+Prayer: "Father, Your word is not an alloy. Forgive my functional unbelief, the braced life that honors You in words and hedges You in practice. Thank You for the one Yes that covers every promise, sealed in the death and resurrection of Jesus. I confess Him as Lord. I believe You raised Him. I put my full weight on that. Amen."
+
+Affirmation: "God's promises are titanium because God cannot lie. Every promise finds its Yes in Christ. I am done bracing. My full weight is on the Rock."
+
+## ACTION STEP
+
+Pick the one promise from your Baseline List that your week most needs. Write it somewhere your bracing happens: the dashboard, the desk, the bathroom mirror, the lock screen. Each time you catch the brace today, read it and physically drop your shoulders once.
+
+## AFTER YOU READ: CHECK-IN
+
+Right now I'm feeling: Grounded / Unbraced a little / Sure of the gospel / Newly sure of the gospel / Tender about the broken promises / Solid / Other: ______
+
+One thing from today I don't want to forget: ______
+
+## GRATITUDE PRACTICE
+
+"Give thanks in all circumstances; for this is the will of God in Christ Jesus for you." (1 Thessalonians 5:18, ESV)
+
+Today I'm grateful for: ______
+
+One promise God has already kept to me, with the receipts: ______
+
+## SACRED PRACTICE: THE FULL WEIGHT
+
+Tonight, stand in front of a sturdy chair. Look at it. You have no doubts about this chair. You will not lower yourself slowly or keep one leg braced. You will just sit.
+
+Before you do, name what the chair is standing in for tonight: "This is the promise I keep testing instead of trusting." Say the promise out loud: His presence, His provision, His keeping of you, His grave-emptying power.
+
+Then sit down the way you always sit down: carelessly, completely, full weight, no hover. Feel what total trust feels like in a body. You do it dozens of times a day with furniture.
+
+Stay seated and say: "God is not a man, that He should lie. Every promise is Yes in Christ. This is how I will sit down on His word."
+
+Tomorrow, your mouth gets enlisted: declarations with your feet planted. Tonight, notice how the chair never once asked you to help hold yourself up. Neither did He.`
 }
-);;;
+);;;;
