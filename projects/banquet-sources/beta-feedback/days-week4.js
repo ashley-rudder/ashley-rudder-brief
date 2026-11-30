@@ -583,5 +583,128 @@ When you finish, stay planted for three breaths and say: "He who promised is fai
 Fold the page of ten into this journal next to the braided cord and the signature. The library of evidence is growing.
 
 Tomorrow, the promise for the cornered: there is always a way out, and it is never the exit you were eyeing. Tonight, ten toes, ten truths, and a harvest change underway in the only field you were ever given: your own mouth.`
+},
+{
+n: 27, title: "God Always Provides a Way Out",
+tease: "Every corner you have ever stood in was built with a door. Today you learn to find it early.",
+body: `## BEFORE YOU READ: TUNE IN
+
+Step 1: Acknowledge Your Humanity. After reading today's title, "God Always Provides a Way Out," I'm feeling: Relieved / Cornered lately / Skeptical, I've felt trapped / Hopeful / Tired of the same fight / Curious where the door is / Steady / Ready / Other: ______
+
+The temptation or trap that keeps finding me is: ______
+
+When it has me cornered, the lie it tells me is (there's no way out / just this once / you've already failed anyway / other): ______
+
+Step 2: Ask For Guidance. God, about the corner I keep ending up in, I need You to help me with: ______
+
+Step 3: Pray. "Father, I know my corner. I know its time of day, its trigger, its favorite lie. Today You say there has never once been a corner without a door in it. Open my eyes before the next time, not after. And give me the legs to use the door. Amen."
+
+Step 4: Sit In Silence (1–2 minutes). Picture the room where your struggle usually wins. Now notice, in the picture, that the room has a door. It always had a door. Sit with that until it feels less like a theory.
+
+Step 5: Open Your Heart. Today I'm open to: Seeing the exits / Being ordinary, not uniquely broken / Pre-deciding / Running when running is holy / Whatever God wants to show me
+
+## SCRIPTURE
+
+1 Corinthians 10:13 (ESV) — "No temptation has overtaken you that is not common to man. God is faithful, and he will not let you be tempted beyond your ability, but with the temptation he will also provide the way of escape..."
+
+Psalm 34:19 (ESV) — "Many are the afflictions of the righteous, but the LORD delivers him out of them all."
+
+2 Peter 2:9 (ESV) — "then the Lord knows how to rescue the godly from trials..."
+
+## REFLECTION: THE DOOR IN THE CORNER
+
+Read the first sentence of today's verse slowly, because it dismantles the loneliest lie your struggle tells: no temptation has overtaken you that is not common to man. Common. Your secret fight, the one you assumed disqualified you from every promise in this book, is not exotic. It is the oldest merchandise in the store. The enemy sells each of us the same struggle in custom packaging and then whispers that nobody else would understand. Paul rips the wrapping off. You are not uniquely broken. You are ordinarily human, and ordinary humans are exactly who the promises were written for.
+
+Now the promise itself, built on the word this whole week keeps landing on: God is faithful. There it is again, the titanium from Day 25, now load-tested in the worst room of your life. He will not let you be tempted beyond your ability, but with the temptation he will also provide the way of escape. Read the geometry of that sentence. The way of escape comes WITH the temptation. Not after it, when the damage is done. Not before it, when you'd avoid the lesson. With it. Every corner you have ever stood in was built with a door, delivered in the same shipment as the trap. The question of your life is not whether the door exists. It is whether you have trained your eyes to look for it while the walls are closing.
+
+And what does the door look like? Almost never like a feeling. Waiting to feel strong is how the corner wins. The door is usually embarrassingly concrete: the phone that calls a friend, the room you physically leave, the verse you say out loud with ten toes down, the app you delete, the drive home by the other route. Joseph, cornered in Potiphar's house by a daily temptation with power behind it, did not stand there negotiating with his feelings. He ran, and left his coat in her hands. Scripture calls that victory, not cowardice. Some doors are for walking through with dignity. Some are for sprinting through with your coat missing. Paul adds one more honesty: the escape is so you can endure it. Sometimes the door does not remove the fight. It gives you the strength to stand inside it without falling.
+
+One last widening of the lens. David says many are the afflictions of the righteous. Many. The righteous life is not the trouble-free life; this book has never sold you that. But the LORD delivers him out of them all. All. And Peter, who collapsed in his own corner once and heard a rooster announce it, writes with a survivor's certainty: the Lord knows how to rescue the godly from trials. Knows how. Rescue is not improvisation for God. It is His specialty, practiced on Noah, on Lot, on Joseph, on Peter himself, and currently being practiced on you.
+
+So today you stop treating your corner as fate and start mapping its door. The faithful God built one in. It came with the shipment.
+
+## PROMPT
+
+Think of the last time the corner won. Looking back honestly: where was the door, and what kept you from using it? ______
+
+## EXERCISE ONE: THE CORNER MAP
+
+Traps are creatures of habit. Map yours.
+
+My corner (the temptation or spiral that keeps finding me): ______
+
+Its usual time of day: ______ Its usual trigger (the feeling, place, person, or scroll that opens the trap): ______
+
+The lie it tells while the walls close: ______
+
+How I usually feel one hour after it wins: ______
+
+You just took away its favorite advantage: surprise.
+
+## EXERCISE TWO: THE EXIT PLAN
+
+Doors work best when you choose them before you need them. Pre-decide now, in writing.
+
+When my corner opens, my way of escape is (pick concrete ones): I physically leave and go to ______ / I call or text ______ / I say my Day 26 statement: ______ / I do this with my hands instead: ______
+
+The first ninety seconds are the whole battle. My first move, rehearsed now, is: ______
+
+## THE TURN: THE DOORS I DECLINED
+
+The hardest honesty of this day: some corners we stay in because part of us wants to.
+
+A door God provided that I saw and did not take: ______
+
+What the staying gave me that I need to name (relief, rebellion, company, numbness): ______
+
+What I now know the staying cost: ______
+
+No shame at this table. The Judge is not reading this page to condemn you; Romans 8:1 already settled that. But the door only helps the one who walks.
+
+## NERVOUS SYSTEM RESET: THE CORNERED BREATH
+
+Panic shrinks rooms. Breath reveals doors.
+
+Breathe in for four counts: "God is faithful." Hold for two, and in the hold, picture the room with its door. Breathe out for six: "There is a way out." Eight rounds. This is the breath to run in the actual moment, because a regulated body finds exits that a panicked one cannot see.
+
+Practice it once now, so it is familiar when the walls move: ______
+
+## PRAYER / AFFIRMATION
+
+Prayer: "Father, thank You that my fight is common and Your faithfulness is not. Thank You that every corner shipped with a door. Train my eyes to find it early, my legs to use it fast, and my heart to believe that running can be holy. And on the days the door is endurance, stand in the corner with me. Amen."
+
+Affirmation: "My struggle is common. My God is faithful. Every corner has a door, and I have pre-decided to use it."
+
+## ACTION STEP
+
+Set one door in place today, physically: save the friend's number to favorites, move the app off your home screen, put the Day 26 statement card where the corner lives. One concrete hinge, installed before the next time.
+
+## AFTER YOU READ: CHECK-IN
+
+Right now I'm feeling: Less alone in the fight / Mapped / Ready / Honest about the declined doors / Relieved / Pre-decided / Other: ______
+
+One thing from today I don't want to forget: ______
+
+## GRATITUDE PRACTICE
+
+"Give thanks in all circumstances; for this is the will of God in Christ Jesus for you." (1 Thessalonians 5:18, ESV)
+
+Today I'm grateful for: ______
+
+One corner God has already gotten me out of, door and all: ______
+
+## SACRED PRACTICE: THE DOORWAY
+
+Tonight, go stand in an actual doorway of your home. Stand in the room on one side and name it, out loud, as your corner: the struggle, the spiral, the trap.
+
+Then say: "No temptation has overtaken me that is not common to man. God is faithful. With the temptation, He provides the way of escape."
+
+And walk through the door. Slowly, deliberately, feeling the threshold under your feet. Turn around and look back at the room from the other side.
+
+That physical memory, the threshold, the turning, the looking back, is being filed in your body tonight so your legs remember it later. Rehearsal is how exits become reflexes.
+
+Leave that door open tonight if you can. Let it preach while you sleep.
+
+Tomorrow, the week in one look: standing, coating, posture, promises, declarations, and doors. Tonight, check every corner of your life again. You will find they all came with exits, installed by a faithful Builder who never once designed a trap for His child.`
 }
-);;;;;
+);;;;;;
