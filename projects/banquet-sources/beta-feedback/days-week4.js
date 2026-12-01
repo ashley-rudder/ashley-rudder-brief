@@ -706,5 +706,117 @@ That physical memory, the threshold, the turning, the looking back, is being fil
 Leave that door open tonight if you can. Let it preach while you sleep.
 
 Tomorrow, the week in one look: standing, coating, posture, promises, declarations, and doors. Tonight, check every corner of your life again. You will find they all came with exits, installed by a faithful Builder who never once designed a trap for His child.`
+},
+{
+n: 28, title: "Weekly Reflection: Authority Review",
+tease: "Six days of new ground. Today you walk the property line and check your grip.",
+body: `## WHAT TODAY IS
+
+Six days of learning what the family name is allowed to do. Today, no new ground. Today you walk the property line and survey what is now yours: a standing, a coating, a posture, a baseline, ten statements, and a door in every corner. Pause. Process. Authority that is never reviewed quietly leaks away.
+
+## BEFORE YOU BEGIN: TUNE IN (SHORT FORM)
+
+Step 1: One word for how I arrive today: ______
+
+Step 2: One thing I need from God in this hour: ______
+
+Step 3: Pray. "Father, this was the week I stopped auditioning and started standing. Walk me back through it slowly. Show me which ground I actually took and which ground I only nodded at. I want to keep all of it. Amen."
+
+Step 4: Sit In Silence (2 minutes today). Stand or sit at full stature, ten toes down, head lifted, and just be quiet with the One who gave you the standing. Authority rests easiest in the presence of its Source.
+
+## SCRIPTURE
+
+John 1:12 (ESV) — "But to all who did receive him, who believed in his name, he gave the right to become children of God,"
+
+Hebrews 10:23 (ESV) — "Let us hold fast the confession of our hope without wavering, for he who promised is faithful."
+
+The right. Hold fast. That is Week 4 in four words: something real was given, and something given must be gripped. We're going back through the week to check your grip.
+
+## THE WEEK IN ONE LOOK
+
+Six days, six pieces of one authority:
+
+- Day 22 — I Am a Child of God. The right, the witness, and the fruit. You did not sneak in; you were given standing, and the evidence bowl went on the counter.
+- Day 23 — Biblical Teflon. Verdicts, weapons, and darts still fly. None of them bond. You built a sword rack and watched the water slide off the pan.
+- Day 24 — Power Pose. Shame has a posture and so does an heir. The Lifter of your head did His work in front of a mirror.
+- Day 25 — God's Promises: Titanium Baseline. The gospel, stated cold, under every other promise. You sat down on a chair with your full weight and learned the word unbraced.
+- Day 26 — Ten Toes Down Statements. Your mouth switched sides. Ten declarations, each anchored to a verse, delivered barefoot and planted.
+- Day 27 — God Always Provides a Way Out. Every corner ships with a door. You mapped yours, pre-decided the exit, and walked a threshold to teach your legs.
+
+Read the list slowly. Circle the day that changed your week the most.
+
+## THE REVIEW
+
+1. Which day gave you ground you can feel yourself standing on now, and at which exact line or practice? ______
+
+2. Which day did you perform rather than receive? (Nodding along is the polite way to decline authority.) ______
+
+3. The week asked your body to act: a fruit bowl, a pan at the sink, a mirror, a chair, bare feet, a doorway. Which practice did you actually do, and what did doing it do? ______
+
+4. Reread your After You Read check-ins from Days 22 through 27. What pattern do you see in what you wrote? ______
+
+5. Day 26 gave you ten statements. Without looking: how many can you say right now? Say the ones you remember out loud, then go retrieve the rest. ______
+
+6. Finish this sentence honestly: "A week ago, when the old verdict spoke, I ______. Now I ______."
+
+## IF YOU MISSED DAYS
+
+No shame at this table. Authority weeks collide with busy lives, and some days got a glance instead of an hour.
+
+Don't try to make up all of them. Pick the ONE whose title names your actual fight and give it its full day this week. The rest will wait. So will He.
+
+The day I'm going back for: ______
+
+## CELEBRATE
+
+Surveying is also counting. Count.
+
+Three things I did this week that the orphan version of me could not have done: 1. ______  2. ______  3. ______
+
+One lie that used to stick that slid off this week: ______
+
+One room I entered at full stature: ______
+
+One door I used instead of staying in the corner: ______
+
+## NERVOUS SYSTEM RESET: THE SURVEYOR'S BREATH
+
+A week of standing taller lives in the body as new, slightly tired muscle. Tonight, consolidate it.
+
+Sit or stand at full stature. Breathe in for four counts: "Given, not earned." Hold for two. Breathe out for six: "Held fast, not wavering." Eight rounds, unhurried. On the last round, let the shoulders settle back and down one final inch, the week's whole lesson in one movement.
+
+What does authority feel like in your body now, compared to seven days ago? ______
+
+## PRAYER / AFFIRMATION
+
+One for the week behind: "He gave me the right to be called His child. I stopped auditioning. Forget not."
+
+One for the week ahead: "Roots were for drinking. What grows next is for giving."
+
+Write your own, if one has been forming: ______
+
+## AFTER YOU REFLECT: CHECK-IN
+
+How do you feel now? Planted / Surveyed and sure / Taller / Still gripping some of it / Grateful / Braver than I arrived / Ready for the last week
+
+What did the Holy Spirit show you in the looking back? ______
+
+## GRATITUDE PRACTICE
+
+1 Thessalonians 5:18 (ESV) — "give thanks in all circumstances; for this is the will of God in Christ Jesus for you."
+
+Three moments from THIS WEEK I'm grateful for: 1. ______  2. ______  3. ______
+
+## SACRED PRACTICE: THE WALK OF THE HOUSE
+
+Tonight, take a slow lap through your home and visit the week's stations like a landowner walking the property.
+
+The fruit bowl on the counter: name one fruit that showed up this week. The pan in the cupboard: name one thing that slid off. The mirror: lift your head in it, once. The chair: sit down, full weight, no hover. The page of ten in your journal: read your three favorites aloud, ten toes down. The doorway: stand in it, then walk through.
+
+At the last station, say: "This house holds a child of God. The standing is real, the promises are titanium, and every corner has a door."
+
+Then turn off the lights like someone who owns the place, because in the Kingdom's ledger, the deed to you is already recorded.
+
+Tomorrow begins the final week: the roots have drunk deep for twenty-eight days, and the last two days turn you toward what roots are for. Tonight, walk your ground. Six days ago it was a map. Now it is territory.`
 }
-);;;;;;
+);;;;;;;
