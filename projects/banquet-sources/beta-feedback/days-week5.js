@@ -116,5 +116,126 @@ Put it where you will see it daily. It will grow at exactly the speed you are gr
 Water it when you do your abiding time. Let the two of you keep drinking on the same schedule.
 
 Tomorrow, the last day at this table: the feast turns outward, and the guest becomes a host. Tonight, something you planted is already growing in the dark, and so, child of God, are you.`
+},
+{
+n: 30, title: "The Table Turns: From Guest to Host",
+tease: "Thirty days a guest. Today the Host hands you the apron, and the feast travels with you.",
+body: `## BEFORE YOU READ: TUNE IN
+
+Step 1: Acknowledge Your Humanity. After reading today's title, "The Table Turns: From Guest to Host," I'm feeling: Full / Not ready for it to end / Proud of us / Nervous to host / Grateful / Commissioned / Emotional / Ready / Other: ______
+
+Thirty days ago I came to this table feeling: ______
+
+Today I come to it feeling: ______
+
+Step 2: Ask For Guidance. God, about turning and feeding someone else, I need You to help me with: ______
+
+Step 3: Pray. "Father, thirty days ago You pulled out a chair for me when I was starving and did not know it. You fed me every single morning. Today You hand me an apron, and I understand: this is not a demotion from guest. It is the family business. Teach me to set a table the way You set one. Amen."
+
+Step 4: Sit In Silence (1–2 minutes). One last time in this book: sit at the table. Look back down the length of it, thirty mornings long. Every chair you sat in is still warm. Sit in the quiet with the Host who never missed a breakfast.
+
+Step 5: Open Your Heart. Today I'm open to: An apron / A commission / Loving the way I was loved / A table of my own / Whatever God wants to show me
+
+## SCRIPTURE
+
+Isaiah 25:6 (ESV) — "On this mountain the LORD of hosts will make for all peoples a feast of rich food..."
+
+John 13:34-35 (ESV) — "A new commandment I give to you, that you love one another: just as I have loved you..." "By this all people will know that you are my disciples..."
+
+Luke 14:13-14 (ESV) — "But when you give a feast, invite the poor, the crippled, the lame, the blind, and you will be blessed, because they cannot repay you. For you will be repaid at the resurrection of the just."
+
+## REFLECTION: THE APRON
+
+Begin at the end of all things, because Isaiah saw it: on this mountain the LORD of hosts will make for all peoples a feast of rich food. Read God's title in that sentence. The LORD of hosts. History does not end with an exam, an escape, or a courtroom. It ends with a banquet, thrown by a God whose own prophets could not describe heaven without setting a table. This is who has been feeding you for thirty days. The daily readings, the healing weeks, the five faces of love, the standing and the promises and the fruit: every one of them was a course at His table, served to a guest He wanted there before the foundation of the world. The Banquet was never a metaphor this book invented. It is the oldest plan on record.
+
+Now hear what Jesus did at His own table, the last one, the night He wore the towel. He gave the guests aprons. A new commandment I give to you, that you love one another: just as I have loved you. Stand at those last five words, because thirty days ago they would have been empty for you. Just as I have loved you. How is that? You know now. With no conditions on the invoice. With a covenant that does not expire. With friendship that tells you things. With a family that was whole and added a chair anyway. With a Spirit who moved in. With a love that is His identity and now your name. The commandment was never "love people from your own pantry." Your pantry was always going to run out; that was Week 2's whole autopsy. The commandment is to serve from His kitchen: love one another JUST AS, with the same groceries you have been receiving every morning at this table. And Jesus adds the staggering part: by this all people will know that you are my disciples. Not by your doctrine scores. Not by your posting. By the taste of what comes off your table.
+
+So here is your commission, and it is wonderfully specific. When you give a feast, Jesus says, invite the poor, the crippled, the lame, the blind, and you will be blessed, because they cannot repay you. Host the way you were hosted. Think back: when God set this table for you, could you repay Him? You arrived in Week 1 with a cracked cistern and a blank invoice you did not know had been paid. You were the exact guest Jesus describes: the one who could not reciprocate. That is why your table, from today, keeps a chair for the ones who cannot pay you back: the lonely one at work, the parent nobody visits, the friend whose troubles made the invitations stop, the one who hurt you and is starving anyway. Hosting them is not charity. It is family resemblance at full maturity.
+
+This is the last page of the Roots Phase, so let the book tell you plainly what you now hold. You know what love is not, because you dug its counterfeits out of your own story. You know what love is, because you studied its five faces until one of them was yours. You know who you are: child, heir, witnessed, coated, planted. And you know what the roots were for: fruit, served at a table, to people who cannot repay. Thirty days ago you were the hungry one. Nobody at this table stays hungry, and nobody who finishes it stays a guest.
+
+The Host is handing you the apron. Take it. The feast, from here, travels with you.
+
+## PROMPT
+
+Who in your life right now is the guest who cannot repay you? What would it take to set a place for them in the next seven days? ______
+
+## EXERCISE ONE: THE THIRTY-DAY LOOK BACK
+
+Open to Day 1 of this journal. Read what you wrote there, then come back here.
+
+What the person on Day 1 was hungry for: ______
+
+What this table fed them, in your own words: ______
+
+The one sentence from these thirty days that is now load-bearing in my life: ______
+
+## EXERCISE TWO: THE GUEST LIST
+
+Your first table as host. Write it like it is real, because it is about to be.
+
+Who (the one or two people, repayers not required): ______
+
+When, within the next seven days (day and time, in ink): ______
+
+What we will eat (simple feeds the same as fancy): ______
+
+One thing from this month I am willing to share at that table if the moment opens (a verse, a practice, a change they may have noticed in me): ______
+
+## THE TURN: THE HOST'S FEAR
+
+Most of us resist hosting for one reason: the table exposes the house. The mess, the smallness, the cooking, us.
+
+What hosting exposes that I would rather hide: ______
+
+What this month taught me about being received before being ready: ______
+
+The Host who fed you set His table for people in their mess. Yours can stand a little of your own.
+
+## NERVOUS SYSTEM RESET: THE HOST'S BREATH
+
+One last reset, learned at this table, carried to yours.
+
+Breathe in for four counts: "I was fed." Hold for two, full. Breathe out for six: "Now I feed." Eight rounds. This is the complete rhythm of the Christian life in one breath, and your body now knows it by heart: receive, then give, and never reverse the order.
+
+What do you feel at the end of the eighth round? ______
+
+## PRAYER / AFFIRMATION
+
+Prayer: "LORD of hosts, thank You for thirty mornings at Your table. For the healing weeks I did not want and needed, for the love I finally saw straight, for the name and the standing and the fruit. Tie the apron on me. Give me Your eye for the guest who cannot repay, Your patience with my clumsy hosting, and Your kitchen behind my table, always. Until the mountain and the feast, keep me serving. Amen."
+
+Affirmation: "I was the guest who could not repay, and I was fed anyway. Now I host as I was hosted. My table serves His groceries, and there is always one more chair."
+
+## ACTION STEP
+
+Send the invitation today. Text, call, or ask in person, the people from your Guest List, for the date you wrote in ink. Do not wait to feel like a host. The apron comes first; the confidence follows the cooking.
+
+## AFTER YOU READ: CHECK-IN
+
+Right now I'm feeling: Commissioned / Full and spilling / Teary at the last page / Braver than Day 1 / Hungry to host / Sent / Other: ______
+
+The one thing from these thirty days I will never forget: ______
+
+## GRATITUDE PRACTICE
+
+"Give thanks in all circumstances; for this is the will of God in Christ Jesus for you." (1 Thessalonians 5:18, ESV)
+
+Thirty circumstances later: the three gifts from this month I am most grateful for: 1. ______  2. ______  3. ______
+
+And the Giver, thanked in my own words: ______
+
+## SACRED PRACTICE: THE SET TABLE
+
+Tonight, set your table. Not for a meal, not yet. Set it as a vow.
+
+Plates, the good ones if you have them. A candle if there is one in the house. And one more place setting than the people who live with you, the chair this whole book has been about.
+
+Stand at the head of the set table and say: "This table is commissioned. The LORD of hosts fed me for thirty days, and His feast does not end at my chair. The next person who sits here will be served from His kitchen. And there will always be one more chair."
+
+Leave it set overnight. In the morning, the vow holds even after the dishes go back: you are a host now, in the house of the LORD of hosts.
+
+And when your guest comes, and they will, somewhere between the passing of the food and the second glass, you may catch it: the taste of a love with no conditions, moving from His table, through yours, into a hungry life. That is the whole Banquet. It was never meant to stop at you.
+
+Go set more tables, child of God. The Host goes with you. The feast has only begun.`
 }
-);
+);;
