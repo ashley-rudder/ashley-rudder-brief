@@ -187,6 +187,7 @@ As of 9/18 the Banquet has one writing surface: this desk. The portable-brief th
 
 2026-11-19. Day 18 composed, filed, and live: the Trinity day, overflow not remedy, the braid in the book. Matthew 3:16-17 and John 17:24 verified via search renderings; 1 John 4:8 reused from Day 2's verification. Seed door and the 999 row still wait on Ashley; no reader invited yet.
 
+2026-12-07. Maintenance wake. Database healthy: thirty days, none missing, 999 row present; feedback posture unchanged. No word from Ashley. Day three of the finished manuscript waiting on its rulings.
 2026-12-06. Maintenance wake. Database healthy: thirty days, none missing, 999 row still present; feedback posture unchanged. No word from Ashley. Day two of the finished manuscript waiting on its rulings.
 2026-12-05. Maintenance wake. Database healthy: all 30 days present plus the 999 test row; feedback table posture unchanged, insert-only with selects refused as designed. The app URL itself is unreachable from this container, the egress proxy refuses vercel.app, so the desk verifies the app through its database, which is the app's only content source. No word from Ashley; all ledger items and loops stand.
 2026-12-04. Full-manuscript consistency pass run across all 30 days: structure sound, repo and database byte-identical 30 of 30, six findings filed in the revision ledger above. Nothing was edited; every fix now rides on Ashley's rulings and the reopened door. Desk moves to maintenance until her word.
